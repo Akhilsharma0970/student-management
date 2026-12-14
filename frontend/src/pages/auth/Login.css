@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-container {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Background Image */
+  background-image: url("../../assets/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: relative;
+}
+
+/* Dark Overlay */
+.login-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+
+  width: 400px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 15px;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 10px;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #f3f4f6;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form input {
+  padding: 14px;
+  margin-bottom: 18px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 8px;
+  font-size: 15px;
+
+  background: rgba(255,255,255,0.9);
+}
+
+.login-form input:focus {
+  box-shadow: 0 0 8px rgba(37, 99, 235, 0.6);
+}
+
+.login-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.login-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+  font-size: 14px;
+}
+
+.error {
+  background: rgba(220, 38, 38, 0.9);
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+@media (max-width: 500px) {
+  .login-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .login-title {
+    font-size: 24px;
+  }
+}
